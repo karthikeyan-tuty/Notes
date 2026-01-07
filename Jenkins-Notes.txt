@@ -14,6 +14,8 @@ Jenkins CI CD
 
 5) Jenkins CI CD Pipeline
 
+7)ppppppp
+
 6) Git + Maven + Docker + Jenkins
 
 =============================
